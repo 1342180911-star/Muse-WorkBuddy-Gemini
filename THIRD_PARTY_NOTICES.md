@@ -1,6 +1,7 @@
 # Third-Party Notices & Attribution
 
-`Muse-WorkBuddy-Gemini` itself is released under the MIT License. It integrates with or
+`Muse-WorkBuddy-Gemini` itself is released under the MIT No Claude License (MIT plus an
+additional restriction on Anthropic, PBC and its affiliates/subsidiaries; see `LICENSE`). It integrates with or
 draws architectural inspiration from the following external projects. No third-party
 source code is vendored into this repository unless explicitly stated.
 
@@ -35,7 +36,7 @@ source code is vendored into this repository unless explicitly stated.
   - Attribution to the upstream authors is requested as good practice even for
     reference-only integration. Gemini Desktop, Muse, and WorkBuddy are separate
     third-party products with their own terms of service, which are not covered by
-    this MIT license or the upstream MIT license.
+    this license or the upstream MIT license.
 
 ## 2. WorkBuddy CDP Automation Technique (`dsh-wb` Audit)
 

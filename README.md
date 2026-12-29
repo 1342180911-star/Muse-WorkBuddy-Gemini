@@ -99,3 +99,9 @@ pip install -r requirements.txt
 - `docs/TROUBLESHOOTING.md` — known issues and fixes
 - `docs/SECURITY.md` — localhost-only debugging port and process hygiene
 - `THIRD_PARTY_NOTICES.md` — third-party dependency sources and licenses
+
+## License / 许可
+
+本项目采用 **MIT No Claude** 许可（见 `LICENSE`）：整体遵循 MIT License 全文，并附加一条限制条款——Anthropic, PBC 及其关联方、子公司不得使用、复制、修改或分发本软件。
+
+This project is licensed under **MIT No Claude** (see `LICENSE`): the full MIT License applies, plus an additional term prohibiting Anthropic, PBC and its affiliates and subsidiaries from using, copying, modifying, or distributing this Software.
