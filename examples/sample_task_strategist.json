@@ -1,0 +1,16 @@
+{
+  "task_id": "demo_strategist_001",
+  "target": "strategist",
+  "phase": "design_code_level",
+  "title": "Design a rate limiter middleware",
+  "repo_url": "https://github.com/<your-org>/<your-repo>",
+  "branch": "main",
+  "prompt": "Provide full copy-paste-ready plain-text Markdown code for a simple rate limiter middleware in Python, including unit tests.",
+  "require_confirm": true,
+  "timeout_seconds": 480,
+  "created_at": "2026-12-29T10:00:00+08:00",
+  "meta": {
+    "requested_by": "Coordinator",
+    "continue_from_task_id": ""
+  }
+}

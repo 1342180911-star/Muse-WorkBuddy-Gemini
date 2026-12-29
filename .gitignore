@@ -1,0 +1,24 @@
+# 本地配置与敏感词规则（严禁入库）
+config.local.json
+sanitize.local.patterns
+*.env
+.env.*
+
+# 运行时数据、队列、日志与 PID
+runtime/
+*.log
+*.jsonl
+*.sqlite3
+*.db
+
+# Python 缓存与虚拟环境
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# 系统与编辑器杂项
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

@@ -1,0 +1,49 @@
+{
+  "runtime_dirs": {
+    "root": "runtime",
+    "inbox": "runtime/inbox",
+    "pending_confirm": "runtime/pending_confirm",
+    "outbox": "runtime/outbox",
+    "done": "runtime/done",
+    "failed": "runtime/failed",
+    "logs": "runtime/logs",
+    "board_events": "runtime/board_events.jsonl",
+    "pid_file": "runtime/pids.json"
+  },
+  "coder_cdp": {
+    "bind_host": "127.0.0.1",
+    "debug_port": 18491,
+    "launch_marker": "--Muse-WorkBuddy-Gemini-managed",
+    "executable_path": "<PATH_TO_CODER_DESKTOP_EXECUTABLE>",
+    "target_url_keyword": "",
+    "input_selector": "textarea, [contenteditable='true']",
+    "send_button_selector": "button[type='submit']",
+    "response_selector": ".message-assistant",
+    "generating_selector": ".is-streaming",
+    "ready_timeout_seconds": 30,
+    "stable_window_seconds": 4.0
+  },
+  "strategist_bridge": {
+    "mode": "cli",
+    "cli_command": ["<PATH_TO_STRATEGIST_BRIDGE_CLI>", "--mode", "cli"],
+    "http_base_url": "http://127.0.0.1:18492",
+    "health_timeout_seconds": 10,
+    "task_poll_interval_seconds": 3.0,
+    "default_timeout_seconds": 480
+  },
+  "dispatch": {
+    "poll_interval_seconds": 1.0,
+    "require_double_confirm": true,
+    "force_plain_text_suffix": "\n\nPlease reply in plain-text Markdown only. Do not output interactive cards, HTML, SVG, or Canvas."
+  },
+  "board_sync": {
+    "enabled": true,
+    "webhook_url": "",
+    "webhook_timeout_seconds": 5
+  },
+  "roles": {
+    "coordinator_name": "Coordinator",
+    "strategist_name": "Strategist",
+    "coder_name": "Coder"
+  }
+}
